@@ -1,0 +1,479 @@
+/* css/style.css */
+
+/* --- Global & Reset --- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica,
+    Arial, sans-serif;
+  line-height: 1.6;
+  background-color: #f8f9fa; /* Latar belakang abu-abu sangat muda */
+  color: #333333; /* Teks abu-abu gelap */
+}
+
+/* --- Struktur Utama --- */
+.irfan_wrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.irfan_container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: #ffffff; /* Latar belakang konten PUTIH */
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  flex-grow: 1;
+}
+
+h1,
+h2,
+h3 {
+  color: #333333; /* Judul standar hitam/abu gelap */
+  margin-bottom: 15px;
+}
+
+p {
+  margin-bottom: 10px;
+}
+
+/* --- Header & Navigasi --- */
+#irfan_header {
+  background-color: #1e5631; /* Header HIJAU TUA */
+  color: white;
+  padding: 20px 0;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.irfan_nav_container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.irfan_logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  text-decoration: none;
+  color: white;
+}
+
+/* Gambar logo di nav */
+.irfan_logo img {
+  height: 40px;
+  vertical-align: middle;
+  margin-right: 10px;
+  border-radius: 50%;
+}
+
+.irfan_menu {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.irfan_menu li {
+  position: relative;
+}
+
+.irfan_menu a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 8px 12px;
+  border-radius: 5px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Efek hover menu */
+.irfan_menu a:hover,
+.irfan_menu a.irfan_active {
+  background-color: #1a4325; /* Hijau lebih gelap lagi untuk hover */
+  color: white;
+}
+
+/* Tombol Menu Mobile (Hamburger) */
+.irfan_menu_toggle {
+  display: none;
+  font-size: 2rem;
+  color: white;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+/* --- Slider Banner (Home) --- */
+.irfan_slider_container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 20px auto;
+  overflow: hidden;
+  position: relative;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  height: 400px;
+}
+
+.irfan_slider {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+  height: 100%;
+}
+
+.irfan_slide {
+  min-width: 100%;
+  height: 100%;
+  position: relative;
+}
+.irfan_slide {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.irfan_slide img {
+  width: 90%;
+  height: 90%;
+  object-fit: cover;
+}
+
+.irfan_slide_content {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  background-color: rgba(30, 86, 49, 0.7); /* Overlay Hijau Tua transparan */
+  color: white;
+  padding: 20px;
+  border-radius: 5px;
+}
+
+.irfan_slider_nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  padding: 0 10px;
+}
+
+.irfan_slider_btn {
+  background-color: rgba(255, 255, 255, 0.8);
+  border: none;
+  color: #333;
+  font-size: 1.5rem;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  transition: background-color 0.3s ease;
+}
+
+.irfan_slider_btn:hover {
+  background-color: #1e5631; /* Aksen hijau tua saat hover */
+  color: white;
+}
+
+/* --- Partner Logos (Home) --- */
+.irfan_logo_section {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.irfan_logo_grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.irfan_logo_grid img {
+  height: 200px;
+  opacity: 0.7;
+  transition: opacity 0.2s ease;
+}
+.irfan_logo_beasiswa img {
+  height: 100px;
+  opacity: 0.7;
+  transition: opacity 0.2s ease;
+}
+
+.irfan_logo_grid img:hover {
+  opacity: 1;
+}
+
+/* --- Search Bar (Halaman Beasiswa) --- */
+.irfan_search_container {
+  margin-bottom: 25px;
+}
+
+#irfan_search_bar {
+  width: 100%;
+  padding: 12px 15px;
+  font-size: 1rem;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+/* --- Kartu Beasiswa --- */
+.irfan_card_container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.irfan_card {
+  background-color: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Animasi kartu */
+.irfan_card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+}
+
+.irfan_card_image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.irfan_card_content {
+  padding: 20px;
+}
+
+.irfan_card_content h3 {
+  margin-top: 0;
+  color: #1e5631; /* Judul kartu berwarna HIJAU TUA */
+}
+
+.irfan_btn {
+  display: inline-block;
+  background-color: #1e5631; /* Tombol aksi utama: Hijau Tua */
+  color: white;
+  padding: 10px 18px;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: 500;
+  text-align: center;
+  border: none;
+  cursor: pointer;
+  margin-top: 15px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+/* Efek hover tombol */
+.irfan_btn:hover {
+  background-color: #1a4325; /* Hijau lebih gelap lagi saat hover */
+  transform: translateY(-2px);
+}
+
+/* --- Halaman Konten Statis (Panduan, Testimoni, Tentang) --- */
+.irfan_content_section ul,
+.irfan_content_section ol {
+  margin-left: 20px;
+  margin-bottom: 15px;
+}
+.irfan_content_section img.irfan_about_logo {
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 50%;
+  display: block;
+  margin-bottom: 20px;
+}
+.irfan_testimonial_card {
+  background-color: #f9f9f9;
+  border-left: 5px solid #1e5631; /* Aksen hijau tua pada testimoni */
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 0 8px 8px 0;
+}
+
+.irfan_testimonial_card blockquote {
+  font-style: italic;
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+}
+
+/* --- Halaman Konten Statis (Panduan, Testimoni, Tentang) --- */
+.irfan_content_section ul,
+.irfan_content_section ol {
+  margin-left: 20px;
+  margin-bottom: 15px;
+}
+
+.irfan_testimonial_card {
+  background-color: #f9f9f9;
+  border-left: 5px solid #1e5631; /* Aksen hijau tua pada testimoni */
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 0 8px 8px 0;
+}
+
+.irfan_testimonial_header {
+  display: flex; /* Menggunakan Flexbox untuk menata foto dan nama */
+  align-items: center; /* Pusatkan foto dan nama secara vertikal */
+  margin-bottom: 15px;
+}
+
+.irfan_testimonial_photo {
+  width: 150px; /* Ukuran foto */
+  height: 150px; /* Ukuran foto */
+  border-radius: 50%; /* Membuat foto menjadi bulat */
+  object-fit: cover; /* Memastikan gambar mengisi area tanpa terdistorsi */
+  margin-right: 15px; /* Jarak antara foto dan nama */
+  border: 2px solid #1e5631; /* Border hijau tua di sekeliling foto */
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Sedikit bayangan */
+}
+
+.irfan_testimonial_name {
+  margin: 0; /* Menghapus margin default paragraf */
+  font-weight: bold;
+  color: #333;
+  font-size: 1.1rem;
+}
+
+.irfan_testimonial_card blockquote {
+  font-style: italic;
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+  margin-left: 75px; /* Memberi indentasi agar sejajar dengan teks nama, di bawah foto */
+  position: relative; /* Untuk penyesuaian jika ada elemen lain */
+}
+
+/* --- Formulir (Pendaftaran & Buku Tamu) --- */
+.irfan_form {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.irfan_form_group {
+  margin-bottom: 20px;
+}
+
+.irfan_form_group label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 500;
+  color: #333;
+}
+
+.irfan_form_group input[type="text"],
+.irfan_form_group input[type="email"],
+.irfan_form_group select,
+.irfan_form_group textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 1rem;
+  font-family: inherit;
+}
+
+.irfan_form_group textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+/* --- Footer --- */
+#irfan_footer {
+  background-color: #222222; /* Footer abu-abu gelap/hitam */
+  color: #aaa;
+  text-align: center;
+  padding: 30px 20px;
+  margin-top: 20px;
+  font-size: 0.9rem;
+}
+
+#irfan_footer p {
+  margin: 5px 0;
+}
+
+/* --- Media Query (Responsif) --- */
+
+/* Tablet & Mobile Besar */
+@media screen and (max-width: 992px) {
+  .irfan_card_container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile Kecil */
+@media screen and (max-width: 600px) {
+  .irfan_nav_container {
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+
+  .irfan_menu_toggle {
+    display: block;
+  }
+
+  .irfan_menu {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    text-align: center;
+    gap: 5px;
+    margin-top: 15px;
+  }
+
+  /* Kelas .irfan_active ditambahkan oleh JS */
+  .irfan_menu.irfan_active {
+    display: flex;
+  }
+
+  .irfan_menu a {
+    display: block;
+    padding: 15px 0;
+  }
+
+  .irfan_menu a:hover,
+  .irfan_menu a.irfan_active {
+    background-color: #1a4325; /* Aksen hijau tua (lebih gelap) di mobile */
+    color: white;
+  }
+
+  .irfan_slider_container {
+    height: 300px;
+  }
+
+  .irfan_slide_content {
+    padding: 10px;
+    bottom: 10px;
+    left: 10px;
+    right: 10px;
+  }
+
+  .irfan_card_container {
+    grid-template-columns: 1fr;
+    width: 100%;
+  }
+
+  .irfan_container {
+    width: 95%;
+    padding: 15px;
+  }
+}
